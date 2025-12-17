@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal  Profile</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: rgb(37, 36, 39);
+            color: oldlace;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        h1, h2 {
+            margin-bottom: 10px;
+        }
+
+        header {
+            background-color: rgb(65, 65, 77);
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #ba9dc0;
+        }
+
+        header p {
+            font-size: 18px;
+            font-weight: normal;
+        }
+
+        .profile {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .profile img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            display: block;
+        }
+
+        .bio {
+            max-width: 500px;
+        }
+
+        .skills {
+            background-color: #2f2d33;
+            text-align: center;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .skill-card {
+            background-color: #ba9dc0;
+            color: #2c2a30;
+            padding: 20px;
+            font-weight: bold;
+            text-align: center;
+            display: inline-block;
+        }
+
+        .contact {
+            max-width: 500px;
+            margin: auto;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        form button {
+            padding: 10px 20px;
+            background-color: #ba9dc0;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        footer {
+            background-color: #2c2a30;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+
+            .profile {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sara Belete</h1>
+        <p>Software Engineering Student</p>
+    </header>
+
+    <section>
+        <div class="profile">
+            <img src="images/Weynu.jpg" >
+            <div class="bio">
+                <p>
+                    I am a software engineering student with strong interest in
+                    cybersecurity and web development. I enjoy learning how
+                    systems work, how they break, and how to secure them.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills">
+        <h2>Skills & Interests</h2>
+        <div class="skills-grid">
+            <div class="skill-card">HTML & CSS</div>
+            <div class="skill-card">Java Programming</div>
+            <div class="skill-card">Cybersecurity</div>
+            <div class="skill-card">Web Development</div>
+        </div>
+    </section>
+
+    <section>
+        <div class="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <label>Name</label>
+                <input type="text" required>
+
+                <label>Email</label>
+                <input type="email" required>
+
+                <label>Message</label>
+                <textarea rows="4" required></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>Sara Belete  2025</p>
+    </footer>
+
+</body>
+</html>
